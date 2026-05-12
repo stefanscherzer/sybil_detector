@@ -1,0 +1,15 @@
+# Environment
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Generated outputs
+reports/
+wallet_cache.json
+
+# macOS
+.DS_Store
